@@ -1,10 +1,11 @@
+My SQL
 Starta alltid med att starta om apache2 med
     sudo service mysql restart
 
 Skapa en ny user
     grant all privileges on *.* to 'username'@'localhost' identified by 'password'
 
-Baskod
+# Baskod
     show database/table;
 
     create -- || --;
@@ -17,7 +18,8 @@ Baskod
 
     SELECT fält(*) from 'tablename'
 
-Kod
+# Kod
+    
     **show** database; - Shows all databases
 
     **create** database 'databasename'; - Creates new database
