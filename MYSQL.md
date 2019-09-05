@@ -1,7 +1,7 @@
 My SQL
 Starta alltid med att starta om apache2 med
-    sudo service mysql restart
-    sudo service apache2 restart
+  `sudo service mysql restart`
+`sudo service apache2 restart`
 Skapa en ny user
     grant all privileges on *.* to 'username'@'localhost' identified by 'password'
 
