@@ -1,57 +1,40 @@
-# Starta server
-kör igång ubuntu kör sudo apt service mysql restart sudo apr service apache2 restart
+Starta alltid med att starta om apache2 med
+    sudo service mysql restart
 
-Om apache2 bråkar pga. port 80. Starta services / tjänster i Windows. Stoppa branchcache och starta om apache2
+Skapa en ny user
+    grant all privileges on *.* to 'username'@'localhost' identified by 'password'
 
-wsp1-mysql Intro till MYSQL
+Baskod
+    show database/table;
 
-Starta server Kör igång Ubuntu(kör du redan linux så...)
+    create -- || --;
 
-kör
+    use database;
 
-sudo service mysql restart sudo service apache2 restart Om apache2 bråkar pga. port 80. Starta services / tjänster i Windows. Stoppa branchcache och starta om apache2
+    describe table;
 
-MYSQL setup Kör
+    insert into 'tablename' (fält) values (värde);
 
-sudo mysql -u root
+    SELECT fält(*) from 'tablename'
 
-#kommandon sudo service restart
+Kod
+    **show** database; - Shows all databases
 
-grandt all privlegaes
+    **create** database 'databasename'; - Creates new database
 
-create database ...;
+    **use** 'databasename'; - Uses database
 
-show databases;
-//Då borde nya databasen komma upp.
+    **show** tables; - Shows all tables
 
-id int unsigned auto-increment primary
+    **create** table 'tablename' (id int unsigneg auto_increment, primary key(id)) engine=innodb; - Creates new table and 1 collumn
 
-create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
-//lägger till en table i test
+    **select** * from 'tablename' - Selects everything inside table
 
-show tables;
+    **alter** table 'tablename' add body varchar(255) not null; - Alter and add string to table
 
-alter table test add body varchar(255) not null;
+    **describe** 'tablename'; - Shows what is in the table
 
-describe test;
+    **alter** table 'tablename' add created_at timestamp NULL, add updated_at timestamp NULL; - Add timestamp created_at 
+     and updated_at
 
-insert into test (body) values ("jag hoppas att det funkar");
-
-select * from test;
-
-use sqlinfo;
-
-create table tweet;
-
-create table tweet (id int unsigned auto_increment, body varchar(140) not null, primary key(id)) engine=innodb;
-
-describe tweet;
-
-alter table tweet add created_at timestamp NULL, add updated_at timestamp NULL;
-
-alter table tweet add author varchar(100) not null;
-
-insert into tweet (body, created_at, author) values ("hello world", now(), now(), 
-"lukas");
-
-select * from tweet;
+    **insert** into 'tablename' (body, created_at, updated_at, author) values ("", now(), now(), ""); -insert multiple into table
